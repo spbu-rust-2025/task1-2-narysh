@@ -10,7 +10,7 @@ fn main() {
                 numbers.push(n)
             }
             Err(_) => {
-                println!("NON");
+                println!("NaN");
                 return;
             }
         }
